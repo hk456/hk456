@@ -29,7 +29,6 @@ I am a **B.Tech student at the National Institute of Technology, Silchar (2025�
 
 ### 🎨 Graphics & Interactive Rendering
 ![OpenGL](https://img.shields.io/badge/openGl-%23FFFFFF.svg?style=for-the-badge&logo=opengl&logoColor=red)
-##### *Deep dives: Camera matrices, PBR lighting, and shader optimization*
 
 ### 🌐 Full-Stack Web Development
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
