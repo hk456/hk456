@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hk456/hk456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Harish Kumar 👋
+### Systems, Graphics, & Applied Machine Learning
+*Turning complex logic into optimized, real-time performance.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 📌 About Me
+I am a **B.Tech student at the National Institute of Technology, Silchar (2025–2029)**. I enjoy figuring out how software interacts efficiently with hardware, exploring low-overhead rendering pipelines, and building modular tools from scratch.
+
+*   🔭 **Current Focus:** Engineering a desktop-grade, real-time OpenGL Scene Editor in C++ to master custom memory management and graphics shaders.
+*   📊 **Data Architecture:** Diverging into Applied ML pipelines, optimizing data processing using NumPy and Pandas frameworks.
+*   🧠 **Problem Solving:** Actively keeping my algorithmic gears sharp with data structures and competitive programming simulations.
+*   ⚙️ **Environment:** Seamlessly navigating my development workspace using Vim modal editing within a WSL 2 Linux environment.
+
+---
+
+## 🛠️ Technical Arsenal
+
+### 💻 Languages & Core Systems
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🎨 Graphics & Interactive Rendering
+![OpenGL](https://img.shields.io/badge/openGl-%23FFFFFF.svg?style=for-the-badge&logo=opengl&logoColor=red)
+![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logoColor=white)
+##### *Deep dives: Camera matrices, PBR lighting, and shader optimization*
+
+### 📈 Data Science & Architecture
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+### 🔧 Development Infrastructure
+![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
+
+---
+
+## 📬 Connect With Me
+
+<div align="left">
+
+*   📩 **Email:** [hk04052006@gmail.com](mailto:hk04052006@gmail.com)
+*   💼 **LinkedIn:** [linkedin.com/in/your-profile-url](https://linkedin.com)
+*   💻 **Competitive Profiles:** [LeetCode / Codeforces Placeholder]
+
+</div>
