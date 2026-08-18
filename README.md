@@ -53,7 +53,7 @@ I am a **B.Tech student at the National Institute of Technology, Silchar (2025�
 <div align="left">
 
 *   📩 **Email:** [hk04052006@gmail.com](mailto:hk04052006@gmail.com)
-*   💼 **LinkedIn:** [in/harish-kumar-451305413](https://linkedin.com/in/harish-kumar-451305413)
+*   💼 **LinkedIn:** [in/harish-kumar](https://www.linkedin.com/in/harish-kumar-543a03383/)
 *   💻 **Competitive Profiles:** [leetcode.com/u/HarishKumar456](https://leetcode.com/u/HarishKumar456/)]
 
 </div>
