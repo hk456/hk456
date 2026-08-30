@@ -1,20 +1,19 @@
 <div align="center">
 
 # Hi, I'm Harish Kumar 👋
-### Systems, Graphics, & Applied Machine Learning
-*Turning complex logic into optimized, real-time performance.*
+### Systems, Graphics, Applied Machine Learning, Deep Learning
 
 ---
 
 </div>
 
-## 📌 About Me
+## About Me
 I am a **B.Tech student at the National Institute of Technology, Silchar (2025–2029)**. I enjoy figuring out how software interacts efficiently with hardware, exploring low-overhead rendering pipelines, and building modular tools from scratch.
 
-*   🔭 **Current Focus:** Engineering a desktop-grade, real-time OpenGL Scene Editor in C++ to master custom memory management and graphics shaders.
-*   📊 **Data Architecture:** Diverging into Applied ML pipelines, optimizing data processing using NumPy and Pandas frameworks.
-*   🧠 **Problem Solving:** Actively keeping my algorithmic gears sharp with data structures and competitive programming simulations.
-*   ⚙️ **Environment:** Seamlessly navigating my development workspace using Vim modal editing within a WSL 2 Linux environment.
+*  **Current Focus:** Learning Deep Learning and making projects on them
+*  **Data Architecture:** Diverging into Applied ML pipelines, optimizing data processing using NumPy and Pandas frameworks.
+*  **Problem Solving:** Actively keeping my algorithmic gears sharp with data structures and algorithms.
+*  **Environment:** Using Vim modal editing within a WSL 2 Linux environment.
 
 ---
 
@@ -39,6 +38,7 @@ I am a **B.Tech student at the National Institute of Technology, Silchar (2025�
 ### 📈 Data Science & Architecture
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Pytorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 ### 🔧 Development Infrastructure
 ![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)
